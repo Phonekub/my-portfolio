@@ -105,6 +105,7 @@ const en = {
     toolsTitle: 'Tools & Software',
   },
   projectsData: {
+
     'trade-area-management': {
       category: 'Web Application',
       title: 'Web Map Service Project (internship)',
@@ -116,6 +117,12 @@ const en = {
       title: 'Court Reservation Mobile App',
       description: 'Real-time sports court reservation application.',
       fullDescription: 'A real-time sports court reservation application that supports searching, booking, and managing court statuses. It includes a notification system to alert users of booking changes, along with a secure payment system.',
+    },
+    'certificate-gosoft': {
+      category: 'Certificate',
+      title: 'Certificate GOSOFT (THAILAND) COMPANY LIMITED',
+      description: 'Graduated internship from GOSOFT (THAILAND) COMPANY LIMITED',
+      fullDescription: 'Graduated internship from GOSOFT (THAILAND) COMPANY LIMITED',
     },
     'coding': {
       category: 'Competition',

@@ -208,26 +208,28 @@ export default function ProjectDetailPage() {
       </div>
 
       {/* Additional Information */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
-        <div className="bg-gray-50 p-6 rounded-lg">
-          <h3 className="text-xl font-bold mb-4">{t.projectDetails?.technologies || 'เทคโนโลยีและเครื่องมือที่ใช้'}</h3>
-          <div className="flex flex-wrap gap-2">
-            {project.badges.map((badge) => (
-              <span
-                key={badge}
-                className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm"
-              >
-                {badge}
-              </span>
-            ))}
+      {project.badges && project.badges.length > 0 && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
+          <div className="bg-gray-50 p-6 rounded-lg">
+            <h3 className="text-xl font-bold mb-4">{t.projectDetails?.technologies || 'เทคโนโลยีและเครื่องมือที่ใช้'}</h3>
+            <div className="flex flex-wrap gap-2">
+              {project.badges.map((badge) => (
+                <span
+                  key={badge}
+                  className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm"
+                >
+                  {badge}
+                </span>
+              ))}
+            </div>
           </div>
-        </div>
 
-        {/* <div className="bg-gray-50 p-6 rounded-lg">
-          <h3 className="text-xl font-bold mb-4">{t.projectType || 'ประเภทโปรเจค'}</h3>
-          <p className="text-gray-600">{project.variant === 'large' ? 'Featured Project' : 'Small Project'}</p>
-        </div> */}
-      </div>
+          {/* <div className="bg-gray-50 p-6 rounded-lg">
+            <h3 className="text-xl font-bold mb-4">{t.projectType || 'ประเภทโปรเจค'}</h3>
+            <p className="text-gray-600">{project.variant === 'large' ? 'Featured Project' : 'Small Project'}</p>
+          </div> */}
+        </div>
+      )}
 
       {/* Related Projects */}
       <div className="mt-16 pt-12 border-t border-gray-200">

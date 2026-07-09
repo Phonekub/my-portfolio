@@ -23,7 +23,7 @@ export default function HomePage() {
   return (
     <main>
       <HeroSection />
-      <FeaturedProjectsSection previewCount={2} />
+      <FeaturedProjectsSection previewCount={3} />
       <TechMarqueeSection />
       <ContactSection />
     </main>

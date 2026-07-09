@@ -105,6 +105,7 @@ const th = {
     toolsTitle: 'เครื่องมือและโปรแกรมที่ใช้งาน',
   },
   projectsData: {
+
     'trade-area-management': {
       category: 'Web Application',
       title: 'Project Web Map Service (นักศึกษาฝึกงาน)',
@@ -116,6 +117,12 @@ const th = {
       title: 'Project Court reservation mobile application',
       description: 'Application จองคอร์ทกีฬาแบบเรียลไทม์',
       fullDescription: 'Application จองคอร์ทกีฬาแบบเรียลไทม์ ที่รองรับการค้นหา การจองและการจัดการสถานะการใช้คอร์ท รวมถึงระบบการแจ้งเตือนให้ผู้ใช้ทราบเมื่อมีการเปลี่ยนแปลงการจอง พร้อมด้วยระบบการชำระเงินที่ปลอดภัย',
+    },
+      'certificate-gosoft': {
+      category: 'Certificate',
+      title: 'Certificate บริษัท โกซอฟท์ (ประเทศไทย) จำกัด',
+      description: 'จบฝึกงานจาก บริษัท โกซอฟท์ (ประเทศไทย) จำกัด',
+      fullDescription: 'จบฝึกงานจาก บริษัท โกซอฟท์ (ประเทศไทย) จำกัด',
     },
     'coding': {
       category: 'Competition',

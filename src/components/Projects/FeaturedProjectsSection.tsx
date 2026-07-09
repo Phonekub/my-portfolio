@@ -10,7 +10,12 @@ type FeaturedProjectsSectionProps = {
 
 // Extract unique categories from projects, excluding specific ones we want to group under "Other"
 const excludedCategories = ['Competition', 'IoT & Hardware'];
-const uniqueCategories = Array.from(new Set(featuredProjects.map(p => (p as any).category).filter(c => c && !excludedCategories.includes(c))));
+const allCategories = featuredProjects.flatMap(p => {
+  const cats = [(p as any).category];
+  if ((p as any).subCategory) cats.push((p as any).subCategory);
+  return cats;
+});
+const uniqueCategories = Array.from(new Set(allCategories.filter(c => c && !excludedCategories.includes(c))));
 const FILTER_CATEGORIES = ['All', ...uniqueCategories, 'Other'];
 
 export function FeaturedProjectsSection({ previewCount }: FeaturedProjectsSectionProps) {
@@ -22,10 +27,11 @@ export function FeaturedProjectsSection({ previewCount }: FeaturedProjectsSectio
   const filteredProjects = isShowAll && activeCategory !== 'All' 
     ? featuredProjects.filter(p => {
         const cat = (p as any).category;
+        const subCat = (p as any).subCategory;
         if (activeCategory === 'Other') {
-          return !cat || excludedCategories.includes(cat);
+          return excludedCategories.includes(cat) || (subCat && excludedCategories.includes(subCat)) || (!cat && !subCat);
         }
-        return cat === activeCategory;
+        return cat === activeCategory || subCat === activeCategory;
       })
     : featuredProjects;
     
@@ -79,6 +85,7 @@ export function FeaturedProjectsSection({ previewCount }: FeaturedProjectsSectio
               key={project.id}
               id={project.id}
               category={displayCategory}
+              subCategory={(project as any).subCategory}
               title={displayTitle}
               description={displayDesc}
               badges={project.badges}
