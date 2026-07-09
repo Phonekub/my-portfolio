@@ -107,7 +107,7 @@ const en = {
   projectsData: {
     'trade-area-management': {
       category: 'Web Application',
-      title: 'Web Map Service Project',
+      title: 'Web Map Service Project (internship)',
       description: 'Web Map Service system for managing and analyzing spatial data and POIs.',
       fullDescription: 'Web Map Service system for managing and analyzing spatial data and POIs.\nThis project presents the development of a "Web Map Service System for Spatial Data Management and Analysis", a web application that helps users effectively display, draw areas, search, and manage Point of Interest (POI) data on an online map. The system is designed to support spatial data management using OpenLayers for frontend map rendering and interaction, and PostGIS on a PostgreSQL database for backend spatial data analysis and storage. It connects via RESTful APIs for fast and secure data exchange.\nKey features include map display from OpenStreetMap, drawing and editing areas (Polygon, Circle, Rectangle), spatial data search and analysis (e.g., finding points within a specified area or near a POI), and managing POI data via web forms. The system validates data, such as checking area overlaps via API and verifying coordinates before saving to the database, to prevent duplicate or incorrect data.',
     },
