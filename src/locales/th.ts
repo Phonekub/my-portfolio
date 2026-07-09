@@ -10,7 +10,7 @@ const th = {
   home: {
     heroSubtitle: 'มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา , วิศวกรรมคอมพิวเตอร์',
     heroTitlePrefix: 'สวัสดีครับ',
-    heroTitleHighlight: 'ผม นายศุภวิชญ์ หิรัญชัย',
+    heroTitleHighlight: 'ผม นายศุภวิชญ์ หิรัญ\u2060ชัย',
     heroParagraph:
       'เว็บไซต์นี้พัฒนาขึ้นเพื่อใช้เป็น Portfolio รวบรวมผลงาน ประสบการณ์ และทักษะด้าน Software Development , Full Stack , Frontend ของผมครับ',
     ctaPrimary: 'ดูผลงานโปรเจกต์',

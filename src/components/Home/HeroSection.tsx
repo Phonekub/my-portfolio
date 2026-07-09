@@ -16,10 +16,10 @@ export function HeroSection() {
           </p>
         </div>
         <div className="overflow-hidden mb-stack-md">
-          <h1 className="reveal-text text-4xl sm:text-5xl md:text-[64px] font-bold leading-tight" style={{ animationDelay: '0.3s' }}>
+          <h1 className="reveal-text text-3xl sm:text-5xl md:text-[64px] font-bold leading-tight" style={{ animationDelay: '0.3s' }}>
             {t.home.heroTitlePrefix}
             <br />
-            <span className="text-primary">{t.home.heroTitleHighlight}</span>
+            <span className="text-primary break-keep">{t.home.heroTitleHighlight}</span>
           </h1>
         </div>
         <div className="overflow-hidden mb-stack-lg">
