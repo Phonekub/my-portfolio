@@ -12,7 +12,7 @@ type ProjectCardProps = {
   images?: string[];
 };
 
-export function ProjectCard({ id, category, title, description, badges, icon, variant = 'large', images }: ProjectCardProps) {
+export function ProjectCard({ id, category, title, description, icon, variant = 'large', images }: ProjectCardProps) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const containerClass = variant === 'large' ? 'md:col-span-8' : 'md:col-span-4';
   const mediaClass = variant === 'large' ? 'aspect-[16/9]' : 'aspect-square';
