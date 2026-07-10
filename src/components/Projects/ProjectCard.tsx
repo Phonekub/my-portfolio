@@ -56,15 +56,32 @@ export function ProjectCard({ id, category, subCategory, title, description, ico
           </>
         )}
         {images && images.length > 0 ? (
-          <img
-            src={images[currentImageIndex]}
-            alt={title}
-            className={
-              id === 'court-reservation-mobile'
-                ? 'w-full h-full object-contain relative z-10 drop-shadow-[0_15px_30px_rgba(0,0,0,0.55)] group-hover:scale-[1.04] transition-transform duration-300'
-                : 'w-full h-full object-contain relative z-10 group-hover:scale-105 transition-transform duration-300 p-2'
-            }
-          />
+          <>
+            <img
+              src={images[currentImageIndex]}
+              alt={title}
+              className={
+                id === 'court-reservation-mobile'
+                  ? 'w-full h-full object-contain relative z-10 drop-shadow-[0_15px_30px_rgba(0,0,0,0.55)] group-hover:scale-[1.04] transition-transform duration-300'
+                  : 'w-full h-full object-contain relative z-10 group-hover:scale-105 transition-transform duration-300 p-2'
+              }
+            />
+            {(images[currentImageIndex].includes('petshop-1') || images[currentImageIndex].includes('petshop-3') || images[currentImageIndex].includes('planner-1') || images[currentImageIndex].includes('planner-2') || images[currentImageIndex].includes('planner-3') || id === 'court-reservation-mobile') && (
+              <div className="absolute top-4 right-4 z-30 bg-[#0058be]/90 text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg backdrop-blur-sm pointer-events-none">
+                Prototype
+              </div>
+            )}
+            {id === 'pet-shop' && !images[currentImageIndex].includes('petshop-1') && !images[currentImageIndex].includes('petshop-3') && (
+              <div className="absolute top-4 right-4 z-30 bg-white/95 text-gray-900 px-3 py-1 rounded-full text-xs font-bold shadow-lg shadow-black/10 border border-gray-200/50 backdrop-blur-sm pointer-events-none">
+                On Web
+              </div>
+            )}
+            {id === 'project-planner' && !images[currentImageIndex].includes('planner-1') && !images[currentImageIndex].includes('planner-2') && !images[currentImageIndex].includes('planner-3') && (
+              <div className="absolute top-4 right-4 z-30 bg-white/95 text-gray-900 px-3 py-1 rounded-full text-xs font-bold shadow-lg shadow-black/10 border border-gray-200/50 backdrop-blur-sm pointer-events-none">
+                On App
+              </div>
+            )}
+          </>
         ) : (
           <span className="material-symbols-outlined text-[64px] text-gray-400">{icon}</span>
         )}

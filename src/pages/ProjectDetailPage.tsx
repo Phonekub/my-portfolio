@@ -113,6 +113,21 @@ export default function ProjectDetailPage() {
                   : 'w-full h-full object-contain relative z-10 p-4'
                   }`}
               />
+              {(project.images[selectedImageIndex].includes('petshop-1') || project.images[selectedImageIndex].includes('petshop-3') || project.images[selectedImageIndex].includes('planner-1') || project.images[selectedImageIndex].includes('planner-2') || project.images[selectedImageIndex].includes('planner-3') || project.id === 'court-reservation-mobile') && (
+                <div className="absolute top-6 right-6 z-30 bg-[#0058be]/90 text-white px-4 py-1.5 rounded-full text-sm font-bold shadow-lg backdrop-blur-sm pointer-events-none">
+                  Prototype
+                </div>
+              )}
+              {project.id === 'pet-shop' && !project.images[selectedImageIndex].includes('petshop-1') && !project.images[selectedImageIndex].includes('petshop-3') && (
+                <div className="absolute top-6 right-6 z-30 bg-white/95 text-gray-900 px-4 py-1.5 rounded-full text-sm font-bold shadow-xl shadow-black/10 border border-gray-200/50 backdrop-blur-sm pointer-events-none">
+                  On Web
+                </div>
+              )}
+              {project.id === 'project-planner' && !project.images[selectedImageIndex].includes('planner-1') && !project.images[selectedImageIndex].includes('planner-2') && !project.images[selectedImageIndex].includes('planner-3') && (
+                <div className="absolute top-6 right-6 z-30 bg-white/95 text-gray-900 px-4 py-1.5 rounded-full text-sm font-bold shadow-xl shadow-black/10 border border-gray-200/50 backdrop-blur-sm pointer-events-none">
+                  On App
+                </div>
+              )}
               {/* Image Navigation */}
               {project.images.length > 1 && (
                 <>
